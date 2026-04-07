@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>კინოსამყარო</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <h1 class="logo" onclick="showCatalog()">კინოსამყარო</h1>
+            <button class="watchlist-btn" onclick="toggleWatchlistView()">სანახავი ფილმები (<span id="count">0</span>)</button>
+        </div>
+    </header>
+
+    <main id="app-content">
+        <section id="catalog-page">
+            <div class="container">
+                <h2 class="main-title">ფილმები</h2>
+                <div class="grid" id="movie-grid"></div>
+
+                <h2 class="main-title">ყველაზე რეიტინგული</h2>
+                <div class="podium-container" id="top-rated-podium"></div>
+
+                <h2 class="main-title">მსახიობები</h2>
+                <div class="actors-grid" id="actors-grid"></div>
+            </div>
+        </section>
+
+        <section id="watchlist-page" class="hidden">
+            <div class="container">
+                <h2 class="main-title">მოგვიანებით სანახავი ფილმები</h2>
+                <div class="grid" id="watchlist-grid"></div>
+            </div>
+        </section>
+
+        <section id="details-page" class="hidden">
+            </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>შენი საყვარელი ფილმები ერთ სივრცეში!</p>
+        </div>
+    </footer>
+
+    <div id="actor-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <img id="modal-img" src="" alt="actor">
+            <h3 id="modal-name"></h3>
+            <p id="modal-bio"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
